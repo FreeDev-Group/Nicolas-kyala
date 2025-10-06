@@ -1,0 +1,82 @@
+
+---Upload files---
+Redux file was not uploaded. Error: No file provided.
+
+---Upload files---
+The import files were successfully uploaded!
+Initial max execution time = 1200
+Files info:
+Site URL = http://localhost:10040
+Data file = C:\Users\Philemon_Dev\Local Sites\nicolas\app\public/wp-content/uploads/2025/10/demo-data.xml
+Widget file = C:\Users\Philemon_Dev\Local Sites\nicolas\app\public/wp-content/uploads/2025/10/widget.wie
+Customizer file = C:\Users\Philemon_Dev\Local Sites\nicolas\app\public/wp-content/uploads/2025/10/alino-customizer.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+[WARNING] Failed to import "Elementor #3062": Invalid post type megamenu
+
+
+------
+New AJAX call!
+[WARNING] Failed to import "Elementor #3062": Invalid post type megamenu
+
+
+---Importing widgets---
+Blog widget area : 
+
+Block - No Title - Imported
+Block - No Title - Imported
+
+Footer Widget Area One : 
+
+Block - No Title - Imported
+
+Footer Widget Area Two : 
+
+Navigation Menu - Business - Imported
+
+Footer Widget Area Three : 
+
+Navigation Menu - Entertainment - Imported
+
+Footer Widget Area Four : 
+
+Navigation Menu - Sports - Imported
+
+Footer Widget Area Five : 
+
+Navigation Menu - Technology - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
